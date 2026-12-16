@@ -975,7 +975,7 @@ view.addEventListener('click',e=>{
 });
 async function verify(f){
  const s=seq,value=f.pin.trim();
- if(!key||scene!=='panel'||await digest(await digest(value))!=='112f9116ba9b96ba4e66c418e64b799fa7362c898cb3ec3f9810577b06320afa'||s!==seq)throw Error('Clave incorrecta.');
+ if(!key||scene!=='panel'||await digest(await digest(value))!=='e61362bababd268423cfaf742c7268d7fc865cfd4e5682bd84f0d32292dab4b0'||s!==seq)throw Error('Clave incorrecta.');
  trial=await digest(value);actions.test()
 }
 modal.addEventListener('close',()=>{if(scene==='panel'&&!modal.open&&!starting)trial=''});
